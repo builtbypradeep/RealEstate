@@ -1,0 +1,24 @@
+<div *ngIf="formVisibile" style="border: 2px solid #ccc; padding: 10px; margin-top: 10px;" >
+    <h2>Add User</h2>
+
+    <form (ngSubmit)="onSumbit()" >
+
+        <div>
+            <label>First Name:</label>
+            <input type="text" [(ngModel)]="newUser.firstName" name="firstName" required />
+        </div>
+
+        <div>
+            <label>Last Name:</label>
+            <input type="text" [(ngModel)]="newUser.lastName" name="lastName" required />
+        </div>
+
+        <div>
+            <label>Contact:</label>
+            <input type="text" [(ngModel)]="newUser.contact" name="contact" required />
+        </div>
+
+        <button type="submit">Add</button>
+
+    </form>
+</div>

@@ -1,0 +1,36 @@
+<div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-8">
+      <!-- Property Card -->
+      <div class="card shadow-sm border-0">
+        <!-- Property Image -->
+        <img [src]="property.imageUrel" class="card-img-top" [alt]="property.name" style="height: 400px; object-fit: cover;">
+
+        <div class="card-body">
+          <!-- Property Title -->
+          <h3 class="card-title fw-bold">{{ property.name }}</h3>
+          <p class="text-muted mb-2"><i class="bi bi-geo-alt-fill"></i> {{ property.address }}</p>
+
+          <!-- Price and Category -->
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <span class="h5 text-primary fw-bold">₹ {{ property.price }}</span>
+            <!-- <span class="badge bg-success">{{ property.CategoryName }}</span> -->
+          </div>
+
+          <!-- Property Details -->
+          <p class="card-text">{{ property.details }}</p>
+
+          <!-- Trending badge -->
+          <!-- <span *ngIf="property.IsTrending" class="badge bg-warning text-dark">Trending</span> -->
+        </div>
+
+        <!-- Footer -->
+        <div class="card-footer bg-transparent border-top-0 text-end">
+          <button class="btn btn-outline-primary" (click)="goBack()">
+            <i class="bi bi-arrow-left"></i> Back
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
